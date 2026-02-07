@@ -1,0 +1,24 @@
+body {
+  font-family: monospace;
+  background: #0b0f14;
+  color: #00ffe0;
+  padding: 20px;
+}
+
+input, select, button {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  background: #111;
+  color: #00ffe0;
+  border: 1px solid #00ffe0;
+}
+
+button {
+  cursor: pointer;
+}
+
+pre {
+  margin-top: 20px;
+  white-space: pre-wrap;
+}
